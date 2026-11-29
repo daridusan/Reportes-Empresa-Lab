@@ -1,0 +1,14 @@
+[
+  {
+    "id": "R-20",
+    "categoria": "operaciones, norte",
+    "notasInternas": "NOTA-SINTETICA-ALFA: revisar",
+    "contactoFicticio": "alfa@example.invalid"
+  },
+  {
+    "id": "R-03",
+    "categoria": "soporte \"remoto\"",
+    "notasInternas": "NOTA-SINTETICA-BETA: cerrado",
+    "contactoFicticio": "beta@example.invalid"
+  }
+]
